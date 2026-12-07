@@ -59,7 +59,7 @@ The first time, it offers to download THE STUDIO (about 117 MB, Windows x64, att
 
 | type this | and it |
 |---|---|
-| `atlas media` | makes videos, slides and demos. On Windows it drives THE STUDIO, a video editor that comes with this build, without a window or in its window while you watch and leave notes. Elsewhere it uses the tools you have installed: HyperFrames, then Remotion, then Manim. Plans first, renders small before well, checks on-screen text for legibility. Also an HTML slide deck, a Playwright walkthrough of a web app, Blender scene checks by numbers, and the look of reference footage as a grade and a cut |
+| `atlas media` | makes videos, slides and demos. On Windows it drives THE STUDIO, a video editor that comes with this build, without a window or in its window while you watch and leave notes. Elsewhere it uses the tools you have installed: HyperFrames, then Remotion, then Manim. Plans first, renders small before well, checks on-screen text for legibility. Also an HTML slide deck, a Playwright walkthrough of a web app, Blender scene checks by numbers, and the look of reference footage as a grade and a cut. With footage that has speech, it first writes down every word with its frames (Whisper, on your machine), so cuts, captions and cues land on the words |
 | `atlas clip` | records the primary screen and renders a video whose camera follows the cursor, with a zoom where you stop or type, and optional click and key sounds |
 
 On Windows `atlas media` brings its own editor. On other systems it directs a framework you install: it says which one it found, and it stops if there is none.
@@ -107,10 +107,12 @@ Billed on `claude-opus-5-5` at 0.1.0. The session rows assume this build saves p
 
 - Video without an account or an upload: everything renders on your machine.
 - `atlas clip` has no dependency but `ffmpeg`: about 51 KB of code and 352 KB of sounds.
-- Only two descriptions are added to every chat, and the 17 files behind `atlas media` are read when it is used.
+- Only two descriptions are added to every chat, and the 18 files behind `atlas media` are read when it is used.
+- Speech to words on your machine: whisper.cpp and a large-v3-turbo model (about 850 MB, fetched once after a yes) turn five minutes of a phone video into 532 words with their frames in about 45 seconds on a desktop CPU. The edges next to a pause are placed on the silence measured in the audio, not on the model's estimate.
 
 ## Disadvantages of this build
 
+- The words tool downloads its engine for Windows x64 only; elsewhere you build whisper.cpp yourself. Whisper mishears names and invents short lines over noise: those words are marked and kept out of the captions, but a transcript nobody proof-read is still a draft. It does not tell speakers apart.
 - `atlas clip` records on Windows only. `plan` and `render` run anywhere, on a recording that already has its trace.
 - It records the whole primary screen, with no window or area selection and no editor: to change a zoom you edit the plan file or record again.
 - THE STUDIO is Windows x64 only and a first version. It cannot draw typeset mathematics, a pencil or brush stroke, handwriting written stroke by stroke, a halftone or a character rig, it has few fonts and no catalogue of ready-made blocks, and its natural voices speak English only. It was never run on a second machine.

@@ -17,7 +17,8 @@ On the beat of the narration: a new sentence that introduces a new thing starts 
 shot; a sentence that adds detail to the same thing keeps the shot and changes one element
 in it. Cut on the action, not after it: the new element appears as the word for it is
 spoken, not a second later. A pause in the voice is a chance to let the picture settle,
-not a reason to change it.
+not a reason to change it. With recorded speech the frames of each word come from `words`
+(`words.md`): a cut on a word is a number read there, not a guess on the waveform.
 
 ## Transitions
 

@@ -76,7 +76,9 @@ natural voices are a package the engine downloads once, after a yes, with
 voice and a path. The length of each file, measured, sets the length of its scene. The
 voice returns no word timings: the cues inside a line come from its pauses, found by
 measuring the silence in the file. A line starts and ends with a little silence and comes
-out quiet; both are measured, not assumed.
+out quiet; both are measured, not assumed. A recorded voice, or footage with speech, goes
+through `words` first (`words.md`): every word with its frames, and the cuts, cues and
+captions placed from them.
 
 **Picture in the effects editor.** One composition per scene. A small program of the
 piece's own (any language) writes the steps to one file, one JSON object per line, from

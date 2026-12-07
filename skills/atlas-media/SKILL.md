@@ -71,6 +71,8 @@ Everything below lives in the `media/` folder beside this file.
    "Blender", "rig", "walk cycle", "retarget", "feet sliding", "facing the wrong way" →
    `blender.md`
    "match the look", "grade like", "same style as this clip", "cut rhythm" → `look.md`
+   footage or a recording with speech to edit, "transcribe", "what does he say", "cut on the
+   words", "remove the pauses", "subtitles from the audio", "where does she say" → `words.md`
 
 The tool must be installed: check with its version command first. Missing: say which and
 how it is installed, and stop; nothing is installed without a yes.
