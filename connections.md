@@ -2,7 +2,17 @@
 
 None of these is required, and none is installed for you: a command is shown, and you run it. "Tried" means it was run here, and what the test covered.
 
-## Generate video from a prompt
+## Generate a picture or a clip from a prompt
+
+### A service you already pay for, through its web page
+
+`atlas media` can ask Gemini, ChatGPT or another service for a picture or a clip by typing the request into the service's page, in a browser where you are signed in, and pressing its download button. Nothing to connect: it needs a browser tool in the session (the browser built into the Claude app, or the Claude extension in your own browser) and your sign-in.
+
+- **Advantages:** no API key and no second bill, it runs on the plan you have. The file is moved into the project and written in a ledger, `generated.jsonl`, with the request that made it.
+- **Disadvantages:** the browser has to be open and signed in. Each request counts against your plan's limits. It is slower than an API, one request at a time, and it stops working when the service changes its page. The service decides the size, the seconds and the sound.
+- **It stops and tells you** when you are not signed in (it never types a password), and when the file does not arrive: then check that the browser is not asking where to save each file, that it is not holding the download for a confirmation, and which folder it saves to.
+- **The terms are yours to keep:** who may use the output, and whether the page may be driven by a program. Read them before a paid or published piece.
+- **Tried:** on 2026-11-20, Gemini in Chrome, one picture (2752x1536, within 30 seconds) and one clip (1280x720, 24 fps, about a minute), both requested and downloaded with nobody touching the browser. The picture was collected by the tool; the clip, made before the tool existed, was moved by hand. The clip came back as 10 seconds with sound, when 8 silent seconds were asked. ChatGPT's page was not run through this. The browser built into the Claude app downloads a file without asking, but no generation was run in it: it was not signed in.
 
 ### WanGP
 

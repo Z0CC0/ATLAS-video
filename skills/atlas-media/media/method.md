@@ -99,7 +99,7 @@ cut short. A film that states facts carries a `FACTS.md`: each claim with its so
 the quoted wording, or the measurement that produced it. (lemomo-ai/lemo-opuscar, MIT.) (The ladder and the stills gate: hyperframes; the
 sheet-strip-crop loop: ClaudeAnimationBase.)
 
-When a generation service or an expensive render is in the plan: the spend is gated. The
+When a generation service (`generate.md`) or an expensive render is in the plan: the spend is gated. The
 idea in text, approved; the still, approved; only then the moving version. Only what was
 approved consumes budget; a partial approval advances the approved items and leaves the
 rest. (gbro-collage-broll, MIT.)

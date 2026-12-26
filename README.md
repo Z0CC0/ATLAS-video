@@ -15,14 +15,14 @@
 </p>
 
 <p align="center">
-  <img alt="version 0.1.3" src="https://img.shields.io/badge/version-0.1.3-ff1f1f?style=flat-square">
+  <img alt="version 0.1.4" src="https://img.shields.io/badge/version-0.1.4-ff1f1f?style=flat-square">
   <img alt="THE STUDIO: Windows x64" src="https://img.shields.io/badge/THE%20STUDIO-Windows%20x64-000?style=flat-square">
   <img alt="outside checks: 201 of 216 pass" src="https://img.shields.io/badge/outside%20checks-201%20of%20216%20pass-000?style=flat-square">
 </p>
 
 ---
 
-**Ask your coding agent for a demo video, and get one, with nothing uploaded.** Everything in [`atlas`](https://github.com/Z0CC0/ATLAS), plus `atlas clip`, which records your screen with a camera that follows the cursor and zooms where you stop or type, and `atlas media`, which makes the video itself: on Windows with THE STUDIO, an editor it drives by commands while you watch if you want, elsewhere with the frameworks you have installed.
+**Ask your coding agent for a demo video, and get one, with nothing uploaded.** Everything in [`atlas`](https://github.com/Z0CC0/ATLAS), plus `atlas clip`, which records your screen with a camera that follows the cursor and zooms where you stop or type, and `atlas media`, which makes the video itself: on Windows with THE STUDIO, an editor it drives by commands while you watch if you want, elsewhere with the frameworks you have installed. The one thing that leaves your machine is opt-in: ask for a generated picture or clip, and the words of that request go to the service you name.
 
 <p align="center"><img src="assets/studio-window.png" alt="THE STUDIO window with a project open: an animated map of an invented island in the viewer, its four layers on the timeline below, and a side bar with the pages for montage, effects, notes and export" width="860"></p>
 
@@ -59,7 +59,7 @@ The first time, it offers to download THE STUDIO (about 117 MB, Windows x64, att
 
 | type this | and it |
 |---|---|
-| `atlas media` | makes videos, slides and demos. On Windows it drives THE STUDIO, a video editor that comes with this build, without a window or in its window while you watch and leave notes. Elsewhere it uses the tools you have installed: HyperFrames, then Remotion, then Manim. Plans first, renders small before well, checks on-screen text for legibility. Also an HTML slide deck, a Playwright walkthrough of a web app, Blender scene checks by numbers, and the look of reference footage as a grade and a cut |
+| `atlas media` | makes videos, slides and demos. On Windows it drives THE STUDIO, a video editor that comes with this build, without a window or in its window while you watch and leave notes. Elsewhere it uses the tools you have installed: HyperFrames, then Remotion, then Manim. Plans first, renders small before well, checks on-screen text for legibility. Also an HTML slide deck, a Playwright walkthrough of a web app, Blender scene checks by numbers, and the look of reference footage as a grade and a cut. When you ask for a generated picture or clip, it requests it on the web page of a service you are signed in to, in your browser, and brings the file into the project |
 | `atlas clip` | records the primary screen and renders a video whose camera follows the cursor, with a zoom where you stop or type, and optional click and key sounds |
 
 On Windows `atlas media` brings its own editor. On other systems it directs a framework you install: it says which one it found, and it stops if there is none.
@@ -91,23 +91,24 @@ node tools/clip/src/cli.mjs make demo.mp4 --seconds 30 --countdown 3 --suoni
 
 | | `atlas` | `atlas-video` |
 |---|---|---|
-| names and descriptions, counted, in every session | 864 | 1,093 |
+| names and descriptions, counted, in every session | 731 | 1,031 |
 | rules injected at `low`, counted | 1,408 | 1,409 |
-| installed and switched off, as billed | 1,382 | 1,745 |
-| first turn at `low`, as billed | 3,500 | 3,868 |
-| first turn at `high`, as billed | 3,678 | 4,046 |
+| installed and switched off, as billed | 1,232 | 1,686 |
+| first turn at `low`, as billed | 3,349 | 3,805 |
+| first turn at `high`, as billed | 3,531 | 3,987 |
 | a 40-turn session at `low`, against no plugin | -18% | -16% |
-| a 295-turn session at `low` | -33% | -32% |
-| a 40-turn session at `high` | -26% | -24% |
+| a 295-turn session at `low` | -33% | -33% |
+| a 40-turn session at `high` | -27% | -25% |
 | a 295-turn session at `high` | -42% | -42% |
 
-Billed on `claude-opus-5-5` at 0.1.0. The session rows assume this build saves per answer what `atlas` saves; that was not measured on this build.
+Billed on `claude-opus-5-5` at 0.1.4. The session rows assume this build saves per answer what `atlas` saves; that was not measured on this build.
 
 ## Advantages of this build
 
 - Video without an account or an upload: everything renders on your machine.
+- Generated pictures and clips on a subscription you already have: no API key and no second bill. Each one is written in a ledger with the request that made it.
 - `atlas clip` has no dependency but `ffmpeg`: about 51 KB of code and 352 KB of sounds.
-- Only two descriptions are added to every chat, and the 17 files behind `atlas media` are read when it is used.
+- Only two descriptions are added to every chat, and the 19 files behind `atlas media` are read when it is used.
 
 ## Disadvantages of this build
 
@@ -115,7 +116,7 @@ Billed on `claude-opus-5-5` at 0.1.0. The session rows assume this build saves p
 - It records the whole primary screen, with no window or area selection and no editor: to change a zoom you edit the plan file or record again.
 - THE STUDIO is Windows x64 only and a first version. It cannot draw typeset mathematics, a pencil or brush stroke, handwriting written stroke by stroke, a halftone or a character rig, it has few fonts and no catalogue of ready-made blocks, and its natural voices speak English only. It was never run on a second machine.
 - On other systems `atlas media` needs a framework you install yourself. HyperFrames made one real 47-second short; Manim, Remotion and Blender were never run, because they were not installed.
-- It does not generate video from a prompt. For that see `connections.md`, and read the licences.
+- It has no model of its own. A generated picture or clip comes from a service's web page driven in a browser: you must be signed in there, the browser must be open, it counts against your plan, and it stops working when the service changes its page. The service decides the seconds, the size and the sound: asked for 8 silent seconds, the one clip tried came back as 10 with sound. Tried on one service, one picture and one clip. Read the service's terms: some restrict automated use of the page.
 - The zoom on the focused field was run on real recordings by its author, not across many apps.
 
 ## Connections
@@ -159,7 +160,7 @@ Figures from 2026-11-02.
 - **OpenMontage goes much further:** twelve production pipelines from research to render, generation, voice, stock footage, budget caps and a review of the result. It costs far more in tokens (3,303 plus a 10,687-token guide) and works only inside its own folder.
 - **HyperFrames has about 450 ready-made blocks, and THE STUDIO has none.** Every scene is built from primitives. For a named ready-made visual, HyperFrames is the better tool. Off Windows, without HyperFrames or Remotion installed, `atlas media` makes nothing.
 - **The two editors under THE STUDIO are the real work.** What is ours is the join, the command line that drives the open window, the notes, and the checks.
-- **Generating from a prompt:** WanGP does it, and we do not.
+- **Generating from a prompt:** WanGP does it on your machine. `atlas media` has no model of its own: when you ask, it types your request into the web page of a service you are signed in to, in your browser, and collects the file. That is slower than an API, it stops working when the page changes, and it was tried on one service: see [`connections.md`](connections.md).
 
 **Not proved:** THE STUDIO made a 49-second presentation with voice, music and subtitles, and 20 ten-second pieces. Their closeness to a reference was judged on stills by the agents that made them, and the package was never run on a second machine. 14 of 216 outside checks fail, on three known defects. With HyperFrames, `atlas media` has made one real short, and it was not judged final. Manim, Remotion and Blender were never run through it. `atlas clip` was tried on real recordings by its author, not across many machines.
 
