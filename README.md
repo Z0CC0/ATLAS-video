@@ -137,7 +137,7 @@ Figures from 2026-11-02.
 
 | project | stars | what it is | what we took | runs on | licence |
 |---|---|---|---|---|---|
-| **`atlas clip`** | | a command for an agent | | Windows | MIT |
+| **`atlas clip`** | | a command for an agent | | Windows | PolyForm Noncommercial |
 | [OpenScreen](https://github.com/siddharthvaddem/openscreen) | 40,019 | desktop app, archived on 2026-10-17 | dwell detection, follow and spring logic, read and rewritten | macOS, Windows, Linux | MIT |
 | [Recordly](https://github.com/webadderallorg/Recordly) | 35,898 | desktop app | the spring numbers are first seen here; the feature list was studied, and no code taken | macOS, Windows, Linux | AGPL-3.0 with added terms |
 | [OpenMontage](https://github.com/calesthio/OpenMontage) | 75,185 | a production system you work inside | read, nothing taken | Python, Node, FFmpeg | AGPL-3.0 |
@@ -152,7 +152,7 @@ Figures from 2026-11-02.
 - **An agent can run it.** A command, with no window to click through. We found no CLI or headless mode in OpenScreen or Recordly.
 - **The zoom follows your typing.** It goes to the field you are typing in, and we found nothing like it in OpenScreen or in a weaker search of Recordly. Keys are counted, never identified.
 - **It weighs almost nothing:** about 51 KB of code against an Electron app, and it is maintained, while OpenScreen is archived.
-- **A licence you can build on:** MIT, against Recordly's AGPL and OpenMontage's AGPL.
+- **Free to use and to change** for noncommercial purposes, with credit to Z0CC0.
 
 **Where they are better, by a long way**
 
@@ -172,4 +172,4 @@ Attach a generator such as WanGP, or another framework, with the advantages, dis
 
 ---
 
-Part of [ATLAS](https://github.com/Z0CC0/ATLAS), which holds the bench behind every figure here. MIT licence; the sounds keep their notice in `tools/clip/assets/suoni/NOTICE.md`.
+Part of [ATLAS](https://github.com/Z0CC0/ATLAS), which holds the bench behind every figure here. Licence: [PolyForm Noncommercial 1.0.0 with additional terms](LICENSE): free to use, fork and change for noncommercial purposes, credit to Z0CC0 is required, and it may not be sold. Versions up to 0.1.4 stay under MIT. The sounds keep their notice in `tools/clip/assets/suoni/NOTICE.md`.
